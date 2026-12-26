@@ -1,0 +1,7 @@
+# Portfolio reference — reproducibility and support
+
+This repository is a static portfolio and sanitized source-reference collection. It does not install or operate the linked flagship products. The current nontruncated source tree has documentation, docs/index.html, and sanitized reference material; no application package, lockfile or requirements manifest is present. Application installation is not applicable.
+
+Use an authorized disposable local checkout. Review the Markdown and static HTML without executing scripts or automatically following external links. The existing quality workflow uses Python 3.12 to validate repository JSON, HTML parsing, Python syntax and relative Markdown links; Node installation/build is conditional on a lockfile and is not applicable to the current tree. Existing CI acceptance is bounded to its exact tested commit; this documentation pass does not rerun it.
+
+Read PROJECTS.md, portfolio-registry.yaml, the README and the source-kit scope notices for project boundaries. Linked products and research histories have their own rights, validation and release gates; portfolio references are not proof of runtime availability or certification. Use the owner contact in README for sanitized reproduction and corrections. Do not disclose sensitive evidence, private records or credentials. GitHub Pages is an independent publication surface: do not publish or change Pages as part of local documentation verification.
